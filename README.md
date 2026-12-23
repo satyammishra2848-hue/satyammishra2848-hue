@@ -17,6 +17,7 @@ I'm Satyam, a CSE (AI) undergrad from India. I mend open source software.
 - A shop that could [sell more than it had in stock](https://github.com/shopstr-eng/shopstr/pull/922) through bundles
 - A quiz where [every player thought they were the host](https://github.com/llaske/sugarizer/pull/2221)
 - A compiler that [accepted constant casts it should reject](https://github.com/p4lang/p4c/pull/6125)
+- An app connector that [demanded a personal account](https://github.com/UsefulSoftwareCo/executor/pull/2731) even when there was a shared one
 
 I also built [Space-Kaksha](https://space-kaksha.vercel.app), a guided space-learning app for Indian students.
 

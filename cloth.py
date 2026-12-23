@@ -30,6 +30,7 @@ DYES = {
     "llaske/sugarizer": [("#d49a2f", "#7c4a14"), ("#c4872a", "#f1dba6")],
     "shopstr-eng/shopstr": [("#a63f2e", "#efc9a5"), ("#8c3227", "#e0a24b")],
     "p4lang/p4c": [("#5f7a58", "#dfe0b8"), ("#4c6650", "#d9b45c")],
+    "UsefulSoftwareCo/executor": [("#8a4f72", "#f0d3ac"), ("#74405f", "#dcb26a")],
 }
 OTHER_DYES = [("#5d7fa3", "#e9e1cc"), ("#7a5a78", "#e8cfa8"), ("#8a6a4a", "#efe0c0"), ("#3f7a7a", "#e6dcb8")]
 
