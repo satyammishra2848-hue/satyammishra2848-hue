@@ -7,8 +7,10 @@ import json
 import math
 import os
 import random
+import re
 import sys
 import urllib.request
+from collections import Counter
 
 from shapely.affinity import rotate
 from shapely.geometry import LineString, Polygon, box
@@ -33,6 +35,13 @@ DYES = {
     "UsefulSoftwareCo/executor": [("#8a4f72", "#f0d3ac"), ("#74405f", "#dcb26a")],
 }
 OTHER_DYES = [("#5d7fa3", "#e9e1cc"), ("#7a5a78", "#e8cfa8"), ("#8a6a4a", "#efe0c0"), ("#3f7a7a", "#e6dcb8")]
+
+NAMES = {
+    "llaske/sugarizer": "Sugarizer",
+    "shopstr-eng/shopstr": "Shopstr",
+    "p4lang/p4c": "P4",
+    "UsefulSoftwareCo/executor": "Executor",
+}
 
 
 # ---------- lettering: single strokes, sewn in satin stitch ----------
@@ -254,6 +263,13 @@ def fetch(kind):
         page += 1
 
 
+def tally(merged):
+    """The line under the cloth: how many patches each project has."""
+    parts = [f'<a href="https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}">{NAMES.get(repo, repo.split("/")[1])}</a> {n}'
+             for repo, n in Counter(p["repo"] for p in merged).most_common()]
+    return f"<b>{len(merged)} patches so far:</b> " + " · ".join(parts)
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1:
         with open(sys.argv[1], encoding="utf-8") as f:
@@ -269,4 +285,10 @@ if __name__ == "__main__":
             with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(draw(prs["merged"], prs["open"], theme, mobile))
             print(path, os.path.getsize(path) // 1024, "KB")
+    with open("README.md", encoding="utf-8") as f:
+        readme = f.read()
+    line = tally(prs["merged"])
+    readme = re.sub(r"(<!-- tally -->).*?(<!-- /tally -->)", lambda m: m[1] + line + m[2], readme, flags=re.S)
+    with open("README.md", "w", encoding="utf-8", newline="\n") as f:
+        f.write(readme)
     print(len(prs["merged"]), "sewn,", len(prs["open"]), "waiting")
