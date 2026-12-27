@@ -6,7 +6,7 @@
     <img alt="Satyam Mishra, embroidered on a hand-stitched cloth. Every patch is one of my merged pull requests." src="cloth-light.svg" width="100%">
   </picture>
   <br>
-  <sub><!-- tally --><b>28 patches so far:</b> <a href="https://github.com/llaske/sugarizer/pulls?q=is%3Apr+is%3Amerged+author%3Asatyammishra2848-hue">Sugarizer</a> 11 · <a href="https://github.com/shopstr-eng/shopstr/pulls?q=is%3Apr+is%3Amerged+author%3Asatyammishra2848-hue">Shopstr</a> 10 · <a href="https://github.com/UsefulSoftwareCo/executor/pulls?q=is%3Apr+is%3Amerged+author%3Asatyammishra2848-hue">Executor</a> 4 · <a href="https://github.com/p4lang/p4c/pulls?q=is%3Apr+is%3Amerged+author%3Asatyammishra2848-hue">P4</a> 3<!-- /tally --></sub>
+  <sub><!-- tally --><b>29 patches so far:</b> <a href="https://github.com/llaske/sugarizer/pulls?q=is%3Apr+is%3Amerged+author%3Asatyammishra2848-hue">Sugarizer</a> 12 · <a href="https://github.com/shopstr-eng/shopstr/pulls?q=is%3Apr+is%3Amerged+author%3Asatyammishra2848-hue">Shopstr</a> 10 · <a href="https://github.com/UsefulSoftwareCo/executor/pulls?q=is%3Apr+is%3Amerged+author%3Asatyammishra2848-hue">Executor</a> 4 · <a href="https://github.com/p4lang/p4c/pulls?q=is%3Apr+is%3Amerged+author%3Asatyammishra2848-hue">P4</a> 3<!-- /tally --></sub>
   <br>
   <sub>Every patch is a pull request of mine that got merged. The chalk outlines are still in review.</sub>
 </p>
